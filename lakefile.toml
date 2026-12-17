@@ -1,0 +1,6 @@
+name = "stellar_energy"
+version = "0.1.0"
+defaultTargets = ["StellarEnergy"]
+
+[[lean_lib]]
+name = "StellarEnergy"
